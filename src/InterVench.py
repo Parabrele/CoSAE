@@ -3,7 +3,7 @@ from tqdm import tqdm
 
 from overcomplete.metrics import r2_score
 
-from src.SAEBench_utils import (
+from src.InterVench_utils import (
     get_batches, compute_z,
     train_classifier, evaluate_classifier, MP_reconstruction, train_bias_from_weights,
     _get_setting, _find_sparse_probe, _train_sparse_probe, _find_S
